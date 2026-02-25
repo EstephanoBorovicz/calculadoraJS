@@ -22,13 +22,10 @@ getData.question("Informe o primeiro número do cálculo: ", function (getPrimei
 
             let operacao = getOperacao
 
-            let validacaoDeDados = require("./validacaoDeDados")
-
-            let resultado = require("./calculadora")
-
             console.log(`O resultado da ${operacao} entre ${primeiroNumero} e ${segundoNumero} é: ${resultado}`)
             getData.close()
 
         })
     })
 })
+

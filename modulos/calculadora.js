@@ -3,17 +3,19 @@ Autor: Estephano Borovicz Bisneto
 data: 24/02/2026
 versão: 1.3.24.2.26
 */ 
-let resultado = 0
 
-function calcular() {
 
-let operacaoValidada = require("./validacaoDeDados")
+
+function calcular(num1,num2,operacao) {
+
+let operacao = require("./validacaoDeDados")
 let primeiroNumeroNumber = require("./validacaoDeDados")
 let segundoNumeroNumber = require("./validacaoDeDados")
 
 let num1 = primeiroNumeroNumber
 let num2 = segundoNumeroNumber
-let operacao = operacaoValidada
+let operacao = operacao
+let resultado = false
 
     switch (operacao) {
         case 'adicao':
@@ -27,5 +29,6 @@ let operacao = operacaoValidada
         default:
             resultado = null;
     }
-    
 }
+
+module.exports = {calcular}

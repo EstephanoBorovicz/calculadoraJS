@@ -1,0 +1,28 @@
+/*
+Objetivo: gerar tabuada utilizando while e for
+Data: 25/02/2026
+Autor: Estephano Borovicz
+Versão: 1.0
+*/
+
+function gerarTabuadaWhilte(multiplicador,limiteInferior,limiteSuperior){
+   
+    let contador = limiteInferior
+    
+    while (contador<=limiteSuperior){
+        resultado = multiplicador*contador
+        console.log(multiplicador + " x " + contador + " = " + resultado)
+        contador++
+    }
+    return resultado
+  
+
+    
+/*    for(let contador = limiteInferior; contador<=limiteSuperior;contador++){
+        resultado = multiplicador*contador
+        console.log(multiplicador + " x " + contador + " = " + resultado)
+    }
+*/
+    
+}
+const start = gerarTabuadaWhilte(7,2,4)

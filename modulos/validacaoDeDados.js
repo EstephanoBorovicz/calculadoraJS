@@ -4,14 +4,14 @@ data: 24/02/2026
 versão: 1.3.24.2.26
 */
 
-function substituirVirgulaPorPontoDosNumeros() {
-    let primeiroNumero = require("./interface")
-    let segundoNumero = require("./interface")
+function substituirVirgulaPorPontoDosNumeros(primeiroNumero,segundoNumero) {
 
     let primeiroNumeroFormatado = primeiroNumero.replaceAll(",", ".")
     let segundoNumeroFormatado = segundoNumero.replaceAll(",", ".")
 
-    return primeiroNumeroFormatado, segundoNumeroFormatado, validarConteudoDasStrings
+    validarConteudoDasStrings
+
+    return primeiroNumeroFormatado, segundoNumeroFormatado
 }
 
 function validarConteudoDasStrings(primeiroNumeroFormatado, segundoNumeroFormatado) {
@@ -29,27 +29,24 @@ function validarConteudoDasStrings(primeiroNumeroFormatado, segundoNumeroFormata
 
         } else {
 
-            let primeiroNumeroFormatadoEValidado = primeiroNumeroFormatado
-            let segundoNumeroFormatadoEValidado = segundoNumeroFormatado
+            transformarStringsEmNumeros
 
-            return primeiroNumeroFormatadoEValidado, segundoNumeroFormatadoEValidado, transformarStringsEmNumeros
+            return true
         }
     }
 }
 
-function transformarStringsEmNumeros(primeiroNumeroFormatadoEValidado,segundoNumeroFormatadoEValidado) {
+function transformarStringsEmNumeros(primeiroNumeroFormatado,segundoNumeroFormatado) {
 
-    let primeiroNumeroNumber = Number(primeiroNumeroFormatadoEValidado)
-    let segundoNumeroNumber = Number(segundoNumeroFormatadoEValidado)
+    let primeiroNumeroNumber = Number(primeiroNumeroFormatado)
+    let segundoNumeroNumber = Number(segundoNumeroFormatado)
 
     validarOperacao
 
-    return primeiroNumeroNumber, segundoNumeroNumber, validarOperacao
+    return primeiroNumeroNumber, segundoNumeroNumber
 }
 
-function validarOperacao() {
-
-    let operacao = require("./interface")
+function validarOperacao(operacao) {
 
     if (operacao != "adicao" && operacao != "subtracao" && operacao != "multiplicacao" && operacao != "divisao") {
 
@@ -57,9 +54,7 @@ function validarOperacao() {
 
     } else {
 
-        let operacaoValidada = operacao
-
-        return operacaoValidada
+        return true
     }
 }
 
